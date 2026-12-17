@@ -32,3 +32,12 @@ Learn how systems stay usable when a machine or other component has a problem.
 - [A ticket-booking website example](./scalability-and-availability-guide.md#how-the-ideas-work-together)
 - [Scalability vs. availability](./scalability-and-availability-guide.md#a-simple-comparison)
 - [Beginner's checklist](./scalability-and-availability-guide.md#beginners-checklist)
+
+## 4. Performance and security
+
+Learn how to make a system fast and efficient while protecting users, data, and services in the [beginner-friendly guide](./performance-and-security.md).
+
+- [Performance: how well does it do the work?](./performance-and-security.md#performance-how-well-does-it-do-the-work)
+- [Security: how do we protect the system?](./performance-and-security.md#security-how-do-we-protect-the-system)
+- [Performance and security together](./performance-and-security.md#performance-and-security-together)
+- [Beginner's checklist](./performance-and-security.md#beginners-checklist)
